@@ -22,9 +22,9 @@ export const AutonomySection = (): JSX.Element => {
   return (
     <section ref={sectionRef} className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 opacity-0">
       <div className="container mx-auto max-w-7xl">
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-16 items-center">
-          {/* Left Content */}
-          <div className="space-y-8">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-16 items-start">
+          
+          <div className="space-y-8 lg:mt-0">
             <h2 className="text-4xl lg:text-5xl font-light text-[#2f171a] leading-tight">
               suçotez sans<br />soucis
             </h2>
@@ -43,17 +43,17 @@ export const AutonomySection = (): JSX.Element => {
             </p>
           </div>
 
-          {/* Center Image */}
-          <div className="flex justify-center">
+          {/*Image */}
+          <div className="flex justify-center lg:mt-16">
             <img
-              className="w-full max-w-md h-auto object-contain transform hover:scale-105 transition-transform duration-500"
+              className="w-[800px]  h-auto object-contain transform hover:scale-105 transition-transform duration-500 -rotate-45"
               alt="Autonomie"
               src="/trasnface-1.png"
             />
           </div>
 
-          {/* Right Content */}
-          <div className="space-y-8">
+          {/* contenu */}
+          <div className="space-y-8 lg:mt-32">
             <div>
               <div className="text-5xl lg:text-6xl font-bold text-[#2f171a] mb-2">
                 50h

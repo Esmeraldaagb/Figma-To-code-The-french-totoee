@@ -19,18 +19,12 @@ export const Header = (): JSX.Element => {
     }`}>
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 lg:h-20">
-          {/* Logo French Flag */}
+          {/* Logo  */}
           <div className="flex items-center space-x-3">
-            <div className="w-8 h-6 relative overflow-hidden rounded-sm">
-              <div className="absolute inset-0 flex">
-                <div className="w-1/3 bg-[#003cb2]"></div>
-                <div className="w-1/3 bg-white"></div>
-                <div className="w-1/3 bg-[#f63c52]"></div>
-              </div>
-            </div>
-            <span className="text-lg font-medium text-[#2f171a] hidden sm:block">
-              the french tototte®
-            </span>
+             
+            <img src='/union.svg'/>
+           
+        
           </div>
 
           {/* CTA Button */}

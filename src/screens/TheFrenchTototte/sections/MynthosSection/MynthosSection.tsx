@@ -24,7 +24,7 @@ export const MynthosSection = (): JSX.Element => {
     <section ref={sectionRef} className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 opacity-0">
       <div className="container mx-auto max-w-6xl">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-          {/* Mynthos Logo */}
+          {/* Logo */}
           <div className="flex justify-center lg:justify-start">
             <img
               className="w-64 h-auto object-contain transform hover:scale-105 transition-transform duration-500"
@@ -33,7 +33,7 @@ export const MynthosSection = (): JSX.Element => {
             />
           </div>
 
-          {/* Content */}
+          {/* Contenu */}
           <div className="space-y-8">
             <div className="space-y-4">
               <h2 className="text-4xl lg:text-5xl font-light text-[#2f171a] leading-tight">

@@ -26,7 +26,7 @@ export const TechnologySection = (): JSX.Element => {
   return (
     <section className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-transparent via-[#ebe0d8]/20 to-transparent">
       <div className="container mx-auto max-w-6xl">
-        {/* Hero Product Image */}
+        {/*  Image */}
         <div ref={imageRef} className="text-center mb-16 opacity-0">
           <img 
             src="/mask-1.svg" 
@@ -35,18 +35,18 @@ export const TechnologySection = (): JSX.Element => {
           />
         </div>
 
-        {/* Technology Title */}
+     
         <div ref={sectionRef} className="text-center mb-16 opacity-0">
           <h2 className="text-4xl lg:text-6xl font-light text-[#2f171a] mb-8">
             technologie<br />
             plug'n'tote<sup className="text-2xl">®</sup>
           </h2>
           
-          {/* Connecting line */}
+          
           <div className="w-px h-24 bg-gradient-to-b from-[#2f171a] to-transparent mx-auto"></div>
         </div>
 
-        {/* Content Grid */}
+      
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 max-w-4xl mx-auto">
           <div className="space-y-6">
             <p className="text-base text-[#81696c] leading-relaxed">
@@ -75,7 +75,7 @@ export const TechnologySection = (): JSX.Element => {
           </div>
         </div>
 
-        {/* CTA Button */}
+        {/* CTA  */}
         <div className="text-center mt-12">
           <Button
             variant="ghost"

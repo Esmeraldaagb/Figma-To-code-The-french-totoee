@@ -19,7 +19,7 @@ export const Footer = (): JSX.Element => {
 
   return (
     <footer className="bg-[#2f171a] text-white relative overflow-hidden">
-      {/* Background decoration */}
+     
       <div className="absolute left-0 bottom-0 w-96 h-96 opacity-20">
         <img
           className="w-full h-full object-contain"
@@ -30,7 +30,7 @@ export const Footer = (): JSX.Element => {
 
       <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
-          {/* Left side - Brand */}
+          {/*  Brand */}
           <div className="space-y-8">
             <div>
               <h2 className="text-3xl lg:text-4xl font-light mb-4">
@@ -51,7 +51,7 @@ export const Footer = (): JSX.Element => {
             </div>
           </div>
 
-          {/* Right side - Cart */}
+          {/* Cart */}
           <div className="space-y-8">
             <div>
               <h3 className="text-2xl lg:text-3xl font-light mb-4">
@@ -60,7 +60,7 @@ export const Footer = (): JSX.Element => {
               <p className="text-[#81696c]">Récapitulatif de votre commande</p>
             </div>
 
-            {/* Cart items */}
+          
             <div className="space-y-4">
               {cartItems.map((item, index) => (
                 <div key={index} className="flex justify-between items-start">
@@ -87,7 +87,7 @@ export const Footer = (): JSX.Element => {
               </div>
             </div>
 
-            {/* Pickup info */}
+            {/* info */}
             <div className="space-y-4">
               <div className="flex justify-between items-center">
                 <span className="text-[#ebe0d8]">Retrait en magasin</span>
@@ -110,12 +110,12 @@ export const Footer = (): JSX.Element => {
               </div>
             </div>
 
-            {/* CTA Button */}
+            {/* CTA */}
             <Button className="w-full bg-[#5d3f43] hover:bg-[#4a2f32] text-[#faf5f3] py-3 rounded-md transition-all duration-200 hover:scale-[1.02]">
               Ajouter au Panier
             </Button>
 
-            {/* Legal text */}
+        
             <div className="text-xs text-[#81696c] leading-relaxed">
               <p>
                 The French Tototte est couverte par une garantie limitée contre

@@ -9,7 +9,7 @@ export const SpotifySection = (): JSX.Element => {
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            entry.target.classList.add('animate-fade-in');
+            entry.target.classList.add("animate-fade-in");
           }
         });
       },
@@ -21,56 +21,54 @@ export const SpotifySection = (): JSX.Element => {
   }, []);
 
   return (
-    <section 
-      ref={sectionRef} 
+    <section
+      ref={sectionRef}
       className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-[#ebe0d8]/30 via-[#ebe0d8]/50 to-[#ebe0d8]/30 opacity-0"
     >
-      <div className="container mx-auto max-w-6xl">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-          {/* Spotify Interface */}
-          <div className="order-2 lg:order-1">
-            <div className="bg-white rounded-2xl p-1 shadow-lg">
-              <img
-                className="w-full h-auto rounded-xl"
-                alt="Spotify Interface"
-                src="/spotify.png"
-              />
-            </div>
+      <div className="container mx-auto max-w-6xl flex flex-col gap-12">
+        
+        {/* Card vide en haut */}
+        <div className="w-full max-w-md mx-auto h-[400px]">
+          <div className="bg-transparent border-2 border-[#30171B] w-full h-full">
+            
           </div>
+        </div>
 
-          {/* Content */}
-          <div className="order-1 lg:order-2 space-y-8">
+        {/* Texte + badge  */}
+        <div className="flex flex-col lg:flex-row gap-8 items-start">
+          
+          {/*  titre + badge + partenariat */}
+          <div className="flex flex-col gap-4 lg:w-1/2">
             <h2 className="text-4xl lg:text-5xl font-light text-[#2f171a] leading-tight">
               suçotez vos titres préférés
             </h2>
 
-            <div className="space-y-6">
-              <div>
-                <Badge
-                  variant="outline"
-                  className="inline-flex items-center gap-2 px-4 py-2 border-[#5d3f43] text-[#5d3f43] mb-2"
-                >
-                  <img
-                    className="w-5 h-5"
-                    alt="Spotify"
-                    src="/mdi-spotify.svg"
-                  />
-                  <span className="font-medium">
-                    Spotify Connect<sup>®</sup>
-                  </span>
-                </Badge>
-                <p className="text-sm text-[#81696c]">
-                  En partenariat exclusif avec Spotify
-                </p>
-              </div>
+            
+          </div>
 
-              <p className="text-base text-[#81696c] leading-relaxed">
-                En connectant votre tototte à votre smartphone par la
-                technologie bluetooth,{" "}
-                <span className="font-semibold text-[#2f171a]">
-                  dégustez vos morceaux
+          {/* description */}
+          <div className="lg:w-1/2 flex flex-col">
+            <p className="text-base text-[#81696c] leading-relaxed">
+              En connectant votre tototte à votre smartphone par la
+              technologie bluetooth,{" "}
+              <span className="font-semibold text-[#2f171a]">
+                dégustez vos morceaux
+              </span>{" "}
+              et vos vidéos préférées directement dans votre bouche
+            </p>
+
+            <div className="flex flex-col gap-2">
+              <Badge
+                variant="outline"
+                className="inline-flex items-center gap-2 px-4 py-2 border-[#5d3f43] text-[#5d3f43]"
+              >
+                <img className="w-5 h-5" alt="Spotify" src="/mdi-spotify.svg" />
+                <span className="font-medium">
+                  Spotify Connect<sup>®</sup>
                 </span>
-                {" "}et vos vidéos préférées directement dans votre bouche
+              </Badge>
+              <p className="text-sm text-[#81696c]">
+                En partenariat exclusif avec Spotify
               </p>
             </div>
           </div>

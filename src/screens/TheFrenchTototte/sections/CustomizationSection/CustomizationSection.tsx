@@ -76,7 +76,7 @@ export const CustomizationSection = (): JSX.Element => {
     <section ref={sectionRef} className="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-transparent to-[#eff2fd]/50 opacity-0">
       <div className="container mx-auto max-w-7xl">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start">
-          {/* Product Carousel */}
+          {/* Produit carousel */}
           <div className="order-2 lg:order-1">
             <div className="relative bg-white rounded-2xl overflow-hidden shadow-lg">
               <div className="aspect-square relative">
@@ -86,7 +86,7 @@ export const CustomizationSection = (): JSX.Element => {
                   className="w-full h-full object-cover transition-opacity duration-500"
                 />
                 
-                {/* Navigation buttons */}
+                {/* Navigation  */}
                 <Button
                   variant="ghost"
                   size="sm"
@@ -105,7 +105,7 @@ export const CustomizationSection = (): JSX.Element => {
                   <ChevronRight className="w-5 h-5" />
                 </Button>
 
-                {/* Dots indicator */}
+                {/* Indicateur */}
                 <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-2">
                   {carouselImages.map((_, index) => (
                     <button
@@ -121,7 +121,7 @@ export const CustomizationSection = (): JSX.Element => {
             </div>
           </div>
 
-          {/* Customization Options */}
+          {/* Options */}
           <div className="order-1 lg:order-2 space-y-12">
             <div>
               <h2 className="text-4xl lg:text-5xl font-light text-[#2f171a] mb-4 leading-tight">
@@ -175,7 +175,7 @@ export const CustomizationSection = (): JSX.Element => {
               </div>
             </div>
 
-            {/* Pack Saveur */}
+
             <div className="space-y-4">
               <h3 className="text-2xl lg:text-3xl font-light text-[#2f171a]">pack saveur</h3>
               <p className="text-sm text-[#81696c]">Choisissez votre pack de saveurs</p>
